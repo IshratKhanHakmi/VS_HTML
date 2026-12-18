@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML - Forms</title>
+  </head>
+  <body>
+    <form action="/action">
+      <div>
+        <label for="username">Name:</label>
+        <input type="text" id="username" placeholder="username" />
+        <label for="password">Password:</label>
+        <input type="password" id="password" placeholder="Password" />
+        <br /><br />
+      </div>
+      <hr />
+      <!-- checkbox -->
+      <div>
+        <label for="90">Above 90: </label>
+        <input type="checkbox" id="90" name="check" value="90+" />
+        <label for="80">80 - 90</label>
+        <input type="checkbox" id="80" name="check" value="80+" />
+      </div>
+      <hr />
+      <!-- Radio buttons -->
+      <div>
+        <h4>FS.C Part 1:</h4>
+        <input type="radio" id="p1" name="fs.c1" value="pass" checked />
+        <label for="p1">Passed</label>
+        <input type="radio" id="f1" name="fs.c1" value="fail" />
+        <label for="f1">Failed</label>
+      </div>
+      <hr />
+      <!-- Selection or dropdown -->
+      <div>
+        <label for="pk">Select your Province</label>
+        <select name="province" id="pk">
+          <option>select your province</option>
+          <option value="kpk" selected>kpk</option>
+          <option value="pun">punjab</option>
+          <option value="sind">sindh</option>
+          <option value="bloach">balochistan</option>
+        </select>
+        <button type="submit">Submit</button>
+      </div>
+      <!-- text area for feedback -->
+      <div>
+        <textarea name="feedback" placeholder="feedback"></textarea>
+      </div>
+    </form>
+    <hr />
+    <!-- searching in url -->
+    <form action="https://www.youtube.com/search">
+      <div>
+        <input type="text" placeholder="youtube" name="search_query" />
+        <button>search</button>
+      </div>
+    </form>
+    <!-- name is very important attribute -->
+    <!-- http://127.0.0.1:5500/action?"search_query=wer" search_query is name given by youtube-->
+    <!--"name=xyz" here name is value putted in name attribute and xyz is value entered by user -->
+    <hr />
+  </body>
+</html>
